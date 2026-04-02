@@ -1,0 +1,20 @@
+# Data Analytics Project: Customer Behavior Analysis
+
+## 📌 Objective
+Analyze customer data to find patterns and insights.
+
+## 📊 Dataset
+Titanic dataset (used as customer dataset)
+
+## ⚙️ Tools Used
+- Python
+- Pandas
+- Matplotlib
+
+## 📈 Key Insights
+- Female customers had higher survival rate
+- Higher class customers had better outcomes
+- Majority customers were young adults
+
+## ✅ Conclusion
+Data analysis helps identify patterns and supports better decision-making.
